@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pray on the Plains | Community Outreach</title>
+<meta name="description" content="Pray on the Plains is a community outreach event. Register your interest today.">
+<style>
+:root{--sun:#e8a33d;--rust:#b5541c;--night:#1f2a44;--sand:#fbf6ec;--ink:#2b2b2b}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--sand);line-height:1.65}
+nav{position:fixed;top:0;width:100%;display:flex;justify-content:space-between;align-items:center;padding:14px 6%;background:rgba(31,42,68,.92);backdrop-filter:blur(6px);z-index:10}
+nav .logo{color:#fff;font-weight:700;letter-spacing:.5px}
+nav a{color:#f3e3c3;text-decoration:none;margin-left:22px;font-size:.95rem}
+nav a:hover{color:var(--sun)}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;color:#fff;padding:120px 6% 140px;position:relative;overflow:hidden;
+background:linear-gradient(180deg,#1f2a44 0%,#5b3f6b 35%,#c9633a 70%,#e8a33d 100%)}
+.hero::after{content:"";position:absolute;bottom:0;left:0;width:100%;height:90px;background:var(--sand);clip-path:polygon(0 70%,12% 55%,28% 68%,45% 50%,62% 66%,80% 52%,100% 68%,100% 100%,0 100%)}
+.hero small{letter-spacing:4px;text-transform:uppercase;color:#ffe3aa;margin-bottom:14px}
+.hero h1{font-size:clamp(2.6rem,7vw,5rem);line-height:1.1;margin-bottom:18px;text-shadow:0 3px 14px rgba(0,0,0,.35)}
+.hero p{font-size:1.25rem;max-width:620px;margin-bottom:34px;color:#fff3dc}
+.btn{display:inline-block;background:var(--sun);color:#1f2a44;font-weight:700;padding:15px 34px;border-radius:50px;text-decoration:none;border:none;font-size:1rem;cursor:pointer;transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.25)}
+section{padding:80px 6%;max-width:1100px;margin:auto}
+h2{font-size:2.1rem;color:var(--night);margin-bottom:12px}
+.bar{width:60px;height:4px;background:var(--rust);border-radius:3px;margin-bottom:26px}
+.lead{font-size:1.1rem;max-width:760px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px;margin-top:34px}
+.card{background:#fff;border-radius:14px;padding:28px;box-shadow:0 6px 22px rgba(31,42,68,.08);border-top:4px solid var(--sun)}
+.card .icon{font-size:2rem;margin-bottom:10px}
+.card h3{color:var(--night);margin-bottom:6px}
+.band{background:var(--night);color:#fff;max-width:none}
+.band .inner{max-width:1100px;margin:auto}
+.band h2{color:#fff}
+.band .card{background:rgba(255,255,255,.08);box-shadow:none;color:#f1e8d6}
+.band .card h3{color:var(--sun)}
+.formwrap{background:#fff;border-radius:16px;padding:38px;box-shadow:0 10px 30px rgba(31,42,68,.12);max-width:680px;margin-top:30px}
+form{display:grid;gap:18px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+label{display:block;font-weight:600;margin-bottom:6px;font-size:.95rem}
+input,select,textarea{width:100%;padding:12px 14px;border:1.5px solid #d9d2c3;border-radius:10px;font:inherit;background:#fffdf9}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--rust);box-shadow:0 0 0 3px rgba(181,84,28,.15)}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:400}
+.check input{width:auto;margin-top:5px}
+.note{font-size:.85rem;color:#6b6b6b}
+#thanks{display:none;text-align:center;padding:20px}
+footer{background:#14192b;color:#c9c3b4;text-align:center;padding:34px 6%;font-size:.9rem}
+@media(max-width:640px){.row{grid-template-columns:1fr}nav a{margin-left:12px;font-size:.85rem}.formwrap{padding:24px}}
+</style>
+</head>
+<body>
+<nav><span class="logo">Pray on the Plains</span>
+<div><a href="#about">About</a><a href="#details">Details</a><a href="#register">Register</a></div></nav>
+
+<header class="hero">
+<small>Community &bull; Prayer &bull; Outreach</small>
+<h1>Pray on the Plains</h1>
+<p>Join us for an outreach event bringing people together to pray, serve and connect with our community.</p>
+<a class="btn" href="#register">Register Your Interest</a>
+</header>
+
+<section id="about">
+<h2>About the Event</h2><div class="bar"></div>
+<p class="lead">Pray on the Plains is a community outreach event happening next year. It is open to people who want to come together in prayer, meet others and make a positive difference in the community. Everyone is welcome, whether you are coming on your own, with friends or as a family.</p>
+<div class="grid">
+<div class="card"><div class="icon">&#128591;</div><h3>Prayer</h3><p>Gather with others for shared times of prayer and reflection.</p></div>
+<div class="card"><div class="icon">&#129309;</div><h3>Outreach</h3><p>Serve and connect with people in the community.</p></div>
+<div class="card"><div class="icon">&#127793;</div><h3>Community</h3><p>Meet new people and build lasting friendships.</p></div>
+</div>
+</section>
+
+<section class="band" id="details"><div class="inner">
+<h2>Event Details</h2><div class="bar"></div>
+<div class="grid">
+<div class="card"><h3>&#128197; When</h3><p>Next year &ndash; exact date to be announced</p></div>
+<div class="card"><h3>&#128205; Where</h3><p>Location to be announced</p></div>
+<div class="card"><h3>&#127915; Cost</h3><p>Details coming soon</p></div>
+<div class="card"><h3>&#128222; Contact</h3><p>Register below and we will get in touch</p></div>
+</div></div>
+</section>
+
+<section id="register">
+<h2>Interested in Coming?</h2><div class="bar"></div>
+<p class="lead">Fill out the form below and we will send you more information as soon as it is ready. Registering your interest is not a commitment.</p>
+<div class="formwrap">
+<form id="f" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+<div class="row">
+<div><label for="first">First name *</label><input id="first" name="first_name" required></div>
+<div><label for="last">Last name *</label><input id="last" name="last_name" required></div>
+</div>
+<div class="row">
+<div><label for="email">Email *</label><input id="email" name="email" type="email" required></div>
+<div><label for="phone">Phone</label><input id="phone" name="phone" type="tel"></div>
+</div>
+<div class="row">
+<div><label for="num">People in your group</label>
+<select id="num" name="group_size"><option>1</option><option>2</option><option>3</option><option>4</option><option>5+</option></select></div>
+<div><label for="how">How did you hear about us?</label>
+<select id="how" name="heard_from"><option>Friend or family</option><option>Church / school</option><option>Social media</option><option>Other</option></select></div>
+</div>
+<div><label for="msg">Questions or comments</label><textarea id="msg" name="message" rows="4"></textarea></div>
+<label class="check"><input type="checkbox" name="updates" checked> I would like to receive updates about this event.</label>
+<button class="btn" type="submit">Submit</button>
+<p class="note">Your details will only be used to contact you about Pray on the Plains.</p>
+</form>
+<div id="thanks"><h3>Thank you!</h3><p>We have received your details and will be in touch soon.</p></div>
+</div>
+</section>
+
+<footer>&copy; Pray on the Plains. All rights reserved.</footer>
+
+<script>
+const f=document.getElementById('f');
+f.addEventListener('submit',async e=>{
+  e.preventDefault();
+  try{
+    const r=await fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}});
+    if(!r.ok) throw 0;
+    f.style.display='none';document.getElementById('thanks').style.display='block';
+  }catch(_){alert('Sorry, something went wrong. Please try again later.');}
+});
+</script>
+</body>
+</html>
